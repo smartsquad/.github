@@ -1,0 +1,57 @@
+<svg width="1200" height="480" viewBox="0 0 1200 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Squad - Software that empowers humans</title>
+  <desc id="desc">A dark Smart Squad profile banner with soft blue, purple, and teal gradients.</desc>
+  <defs>
+    <linearGradient id="headline" x1="74" y1="0" x2="590" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A0AAB8"/>
+      <stop offset="0.55" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D7E3EA"/>
+    </linearGradient>
+    <filter id="blur" x="-220" y="-220" width="1640" height="920" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="480" rx="28" fill="#0A0A0A"/>
+  <g filter="url(#blur)">
+    <circle cx="214" cy="116" r="180" fill="#6482B4" fill-opacity="0.38"/>
+    <circle cx="873" cy="146" r="210" fill="#8264B4" fill-opacity="0.32"/>
+    <circle cx="641" cy="390" r="190" fill="#5096A0" fill-opacity="0.30"/>
+  </g>
+
+  <path d="M74 392C212 321 314 321 448 370C595 424 711 409 836 328C951 254 1016 222 1126 260" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M78 96H428" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M78 400H520" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <g transform="translate(76 72)">
+    <rect width="64" height="64" rx="16" fill="#F5F4F0"/>
+    <g transform="translate(18 17) scale(1.02)" fill="#1A1A1A">
+      <path d="M4.78266 10.8624C4.90425 10.8219 4.94478 10.7003 4.94478 10.5382C4.94478 10.3761 4.86372 10.295 4.78266 10.2139L0.567434 8.10633C0.445841 8.06579 0.324248 8.06579 0.202655 8.10633C0.081062 8.18739 0 8.30898 0 8.43057V12.5647C0 12.6863 0.081062 12.8079 0.202655 12.889C0.324248 12.9295 0.445841 12.9295 0.567434 12.889L4.78266 10.8624Z"/>
+      <path d="M27.5205 14.2265C27.5205 14.1049 27.48 13.9833 27.3584 13.9022L21.7651 11.1461C21.6435 11.1056 21.5219 11.1056 21.4408 11.1461L14.3074 14.6723C14.1858 14.7128 13.9831 14.7128 13.9021 14.6723L6.76863 11.1461C6.64703 11.1056 6.52544 11.1056 6.44438 11.1461L0.851103 13.9022C0.688979 13.9833 0.526855 14.1049 0.526855 14.267C0.526855 14.4291 0.567386 14.5102 0.688978 14.5913L13.74 21.0357C13.8615 21.1167 13.9831 21.1167 14.0642 21.0357L27.2773 14.5913C27.3989 14.5102 27.4394 14.4291 27.4394 14.2265"/>
+      <path d="M4.13428 4.90418L17.9959 11.7539L20.752 10.4164L6.89038 3.4856L4.13428 4.86365V4.90418Z"/>
+      <path d="M8.02539 2.95884L21.887 9.84911L24.2783 8.67371L10.4167 1.82397L8.06592 2.95884H8.02539Z"/>
+      <path d="M14.2263 0.0405311C14.1047 0 13.9831 0 13.9021 0.0405311L11.5107 1.21593L25.3723 8.06567L27.3178 7.09292C27.4394 7.01186 27.4799 6.89027 27.4799 6.76867C27.4799 6.64708 27.4394 6.52549 27.3178 6.44443L14.1858 0L14.2263 0.0405311Z"/>
+      <path d="M13.9021 13.6184C14.0237 13.6995 14.1453 13.6995 14.2263 13.6184L16.8203 12.3619L2.95871 5.51221L0.851097 6.56601C0.729504 6.60654 0.60791 6.72814 0.60791 6.93079C0.60791 7.13345 0.648442 7.17398 0.770035 7.25504L13.9021 13.6995V13.6184Z"/>
+      <path d="M7.70096 19.0901C7.57937 19.0496 7.45777 19.0496 7.37671 19.0901L4.62061 20.4276L13.4969 24.8455V22.1704C13.4969 22.0489 13.4564 21.9273 13.3348 21.8462L7.70096 19.0496V19.0901Z"/>
+      <path d="M0.851097 22.2921C0.729504 22.3326 0.60791 22.4542 0.60791 22.6164C0.60791 22.7785 0.648442 22.8595 0.770035 22.9406L13.0104 28.9392C13.132 29.0203 13.2536 29.0203 13.3752 28.9392C13.4968 28.8987 13.5373 28.7771 13.5373 28.6149V25.9399L3.44508 20.9546L0.851097 22.2921Z"/>
+      <path d="M27.5207 15.5639L14.8345 21.8056C14.7129 21.8867 14.6318 22.0083 14.6318 22.1299V28.5743C14.6318 28.6959 14.7129 28.8175 14.8345 28.8985C14.9561 28.9391 15.0777 28.9391 15.1993 28.8985L27.8449 22.6973C27.9665 22.6568 28.0071 22.5352 28.0071 22.3731V15.8476C28.0071 15.726 27.9665 15.6044 27.8449 15.5233C27.8044 15.4828 27.6828 15.4828 27.5207 15.5233"/>
+    </g>
+  </g>
+
+  <g transform="translate(76 164)" font-family="'Plus Jakarta Sans', Inter, Arial, sans-serif">
+    <text x="0" y="0" fill="#E0E0E0" fill-opacity="0.72" font-size="17" font-weight="700" letter-spacing="6">SMART SQUAD</text>
+    <text x="0" y="70" fill="url(#headline)" font-size="64" font-weight="700" letter-spacing="-1">Software that</text>
+    <text x="0" y="144" fill="url(#headline)" font-size="64" font-weight="700" letter-spacing="-1">empowers humans.</text>
+    <text x="0" y="206" fill="#E0E0E0" fill-opacity="0.78" font-size="22" font-weight="500">Tailored solutions with radical usability and pragmatic AI.</text>
+
+    <g transform="translate(0 248)" font-size="15" font-weight="700" fill="#E0E0E0">
+      <rect x="0" y="-26" width="154" height="42" rx="12" fill="#ECEAE5" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="18" y="1">radical usability</text>
+      <rect x="172" y="-26" width="132" height="42" rx="12" fill="#ECEAE5" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="190" y="1">pragmatic AI</text>
+      <rect x="322" y="-26" width="148" height="42" rx="12" fill="#ECEAE5" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="340" y="1">strategic assets</text>
+    </g>
+  </g>
+
+</svg>
