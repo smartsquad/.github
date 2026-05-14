@@ -17,11 +17,15 @@
 
 <table>
   <tr>
-    <td width="96" valign="top">
-      <a href="https://smartsquad.io">
-        <img src="./assets/logo-mark-dark.svg#gh-light-mode-only" width="68" alt="Smart Squad">
-        <img src="./assets/logo-mark-light.svg#gh-dark-mode-only" width="68" alt="Smart Squad">
-      </a>
+    <td width="96" valign="center">
+      <p align="center">
+        <a href="https://smartsquad.io">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-mark-light.svg">
+            <img src="./assets/logo-mark-dark.svg" width="84" alt="Smart Squad">
+          </picture>
+        </a>
+      </p>
     </td>
     <td valign="top">
       <h2>Software that empowers humans</h2>
